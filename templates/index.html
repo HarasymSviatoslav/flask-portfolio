@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ridho Portfolio</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">R</div>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#blog">Blog</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-text">
+            <h1>Hello<br>I'm Ridho</h1>
+            <p>Freelancer Web Developer</p>
+            <button>Hire Me</button>
+        </div>
+        <div class="hero-image">
+    <img src="{{ url_for('static', filename='img/ridho.jpg') }}" alt="Ridho">
+</div>
+
+        </div>
+    </section>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit...</p>
+        <button>Hire Me</button>
+        <button>View CV</button>
+    </section>
+
+    <section id="services">
+        <h2>Services</h2>
+        <div class="cards">
+            <div class="card">
+                <h3>Web Development</h3>
+                <p>Lorem ipsum dolor sit amet...</p>
+            </div>
+            <div class="card">
+                <h3>Web Design</h3>
+                <p>Lorem ipsum dolor sit amet...</p>
+            </div>
+            <div class="card">
+                <h3>App Design</h3>
+                <p>Lorem ipsum dolor sit amet...</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="blog">
+        <h2>Blog</h2>
+        <div class="blog-cards">
+            <div class="blog-card">Learn HTML</div>
+            <div class="blog-card">Learn CSS</div>
+            <div class="blog-card">Learn Javascript</div>
+            <div class="blog-card">Learn Go Lang</div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact</h2>
+        <form>
+            <input type="email" placeholder="Email">
+            <input type="text" placeholder="Name">
+            <textarea placeholder="Message"></textarea>
+            <button type="submit">Send</button>
+        </form>
+        <div class="social">
+            <p>089522321231</p>
+            <p>@satriwan.ridho</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>@ridhoSatriawan</p>
+    </footer>
+</body>
+</html>
